@@ -1,0 +1,19 @@
+---
+title: "Romain Peter"
+description: "Romain Peter — Docteur en philosophie."
+toc: false
+---
+
+Docteur en philosophie, Université de Strasbourg.
+
+## Thèse
+
+*Les médiations de la rationalité. Objectivation, historicité et clôture dans la philosophie des mathématiques française.*
+
+Soutenance : 26 novembre 2026.
+Direction : Édouard Mehl.
+Laboratoire de préparation : Centre de recherches en philosophie allemande et contemporaine (CRePhAC, UR 2326).
+
+[Résumé →](these.qmd){.text-link}
+
+[Publications](publications.qmd) · [Communications](communications.qmd)

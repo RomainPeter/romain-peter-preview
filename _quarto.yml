@@ -1,0 +1,34 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - these.qmd
+    - archives.qmd
+    - en.qmd
+    - jungle-de-janiszewski.qmd
+    - 404.qmd
+  pre-render: python3 scripts/build_catalogue.py
+  resources:
+    - assets/publications.bib
+    - assets/textes/**
+
+lang: fr
+website:
+  title: Romain Peter
+  site-url: https://romainpeter.github.io/romain-peter-preview/
+  description: 'Romain Peter — Docteur en philosophie (philosophie des mathématiques, histoire des sciences, phénoménologie). Publications, prépublications et archives.'
+  navbar: false
+  search: false
+  back-to-top-navigation: false
+
+format:
+  html:
+    theme: [cosmo, assets/theme.scss]
+    toc: false
+    anchor-sections: false
+    smooth-scroll: false
+    link-external-icon: false
+    link-external-newwindow: false
+    include-before-body: assets/header.html
+    html-math-method: katex
