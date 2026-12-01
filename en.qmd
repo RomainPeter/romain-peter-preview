@@ -35,4 +35,4 @@ The Bibliothèque nationale et universitaire de Strasbourg holds two unpublished
 
 ## Contact & Identifiers
 
-ORCID: TODO_ORCID · HAL: TODO_HAL_URL · [PhilPapers](https://philpeople.org/profiles/romain-peter) · Google Scholar: TODO_GOOGLE_SCHOLAR_URL · Email: TODO_EMAIL.
+[ORCID 0009-0000-6576-4835](https://orcid.org/0009-0000-6576-4835) · [HAL 1710807](https://hal.science/search/index/?q=%2A&authIdHal_i=1710807&submitType_s=notice&sort=producedDate_tdate%2Bdesc) · [PhilPapers](https://philpeople.org/profiles/romain-peter) · Google Scholar: TODO_GOOGLE_SCHOLAR_URL · Email: TODO_EMAIL.
